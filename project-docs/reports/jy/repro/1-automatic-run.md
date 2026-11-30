@@ -112,7 +112,7 @@ python run_batch.py --arms a b --repeats 3 --model claude-opus-5-5
 python aggregate.py --arms a b --out "$HOME\ga-test\results-cost.md"
 ```
 
-- 안내서(TESTING.md)에 적힌 `--arms a:a b:b` 는 오류가 납니다. 위처럼 `--arms a b` 로 씁니다.
+- `--arms a b` 는 라벨과 같은 이름의 시험용 홈을 씁니다. 안내서(TESTING.md)의 `--arms a:a b:b` 도 #33 이후에는 같은 뜻으로 동작합니다(그 전 키트에서는 인자 오류가 났습니다).
 - 도중에 끊겨도 같은 명령을 다시 넣으면 끝난 것은 건너뛰고 이어서 합니다.
 
 ## 4. 결과 보기
